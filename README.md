@@ -6,6 +6,22 @@ A modern **ReactJS** ecommerce dashboard application that provides detailed anal
 ## Live preview
 https://juspay-project-1.vercel.app/
 
+## Design Decisions, Challenges, and Improvements
+
+### Design Decisions
+- **Table:** Used **Material-UI Table** for the Order List because it provides a clean and responsive structure, built-in accessibility, and easy integration with React.
+- **Styling:** Combined **Tailwind CSS** with Material-UI to achieve a modern and consistent design while keeping utility-first styling for rapid UI development.
+- **Charts:** Chose **Chart.js** for displaying analytics data due to its simplicity, customization options, and smooth integration with React.
+
+### Challenges
+- **Implementing Charts:** This was my first time integrating charts in a React project. Configuring line charts with smooth curves, custom tooltips, and handling different datasets required experimentation and learning.
+- **Theme Support:** Ensuring that both light and dark themes worked seamlessly across tables, charts, and components needed careful consideration of colors and styles.
+
+### Improvements Made
+- Added **search, filter, and sorting functionality** to the order list to enhance usability.
+- Implemented **light and dark themes** to improve user experience.
+- Optimized charts for better visualization with smooth curves, hover effects, and different dataset styling.
+
 
 ## Features
 

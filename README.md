@@ -3,6 +3,9 @@
 A modern **ReactJS** ecommerce dashboard application that provides detailed analytics and order management features. This dashboard includes an interactive **Order List** with search, sorting, and filter functionalities, and supports both **light and dark themes** for a better user experience.
 
 ---
+## Live preview
+https://juspay-project-1.vercel.app/
+
 
 ## Features
 
